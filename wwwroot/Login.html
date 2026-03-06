@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshTrack - Login</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="login-page">
+    <div class="login-container">
+        <div class="login-left">
+            <div class="logo-section">
+                <div class="logo-icon">🍎</div>
+                <h1 class="brand-title">FreshTrack</h1>
+            </div>
+            <p class="tagline">Keep your kitchen organized and never let food go to waste again.</p>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-value">50%</div>
+                    <div class="stat-label">Less Waste</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">2hrs</div>
+                    <div class="stat-label">Saved Weekly</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">$200</div>
+                    <div class="stat-label">Monthly Savings</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="login-right">
+            <div class="login-form-container">
+                <h2 class="form-title">Welcome back</h2>
+                <p class="form-subtitle">Enter your credentials to access your account</p>
+
+                <div id="alert-container"></div>
+
+                <div class="tab-buttons">
+                    <button class="tab-btn active" data-tab="signin">Sign In</button>
+                    <button class="tab-btn" data-tab="signup">Sign Up</button>
+                </div>
+
+                <form class="auth-form" id="signin-form">
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" id="signin-email" placeholder="you@example.com" required value="john@example.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Password</label>
+                        <input type="password" id="signin-password" placeholder="••••••••" required value="password123">
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Sign In →</button>
+                </form>
+
+                <form class="auth-form" id="signup-form" style="display: none;">
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" id="signup-name" placeholder="John Doe" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" id="signup-email" placeholder="you@example.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Password</label>
+                        <input type="password" id="signup-password" placeholder="••••••••" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Confirm Password</label>
+                        <input type="password" id="confirm-password" placeholder="••••••••" required>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Create Account →</button>
+                </form>
+
+                <p class="signup-link">
+                    <span id="switch-text">Don't have an account?</span>
+                    <a href="#" id="switch-link">Sign up</a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>

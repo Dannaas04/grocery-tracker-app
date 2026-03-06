@@ -1,0 +1,327 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F84354F1-D269-49B2-A0FF-89FA21A5C69D}|FreshTrack.csproj|C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{F84354F1-D269-49B2-A0FF-89FA21A5C69D}|FreshTrack.csproj|solutionrelative:web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F84354F1-D269-49B2-A0FF-89FA21A5C69D}|FreshTrack.csproj|C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\chatbothandler.ashx||{DAB1E6DB-4119-49A3-ACE3-0FE8F3E0669F}",
+      "RelativeMoniker": "D:0:0:{F84354F1-D269-49B2-A0FF-89FA21A5C69D}|FreshTrack.csproj|solutionrelative:chatbothandler.ashx||{DAB1E6DB-4119-49A3-ACE3-0FE8F3E0669F}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F84354F1-D269-49B2-A0FF-89FA21A5C69D}|FreshTrack.csproj|c:\\users\\toshiba\\downloads\\web lab\\freshtrack\\freshtrack\\wwwroot\\js\\auth.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{F84354F1-D269-49B2-A0FF-89FA21A5C69D}|FreshTrack.csproj|solutionrelative:wwwroot\\js\\auth.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F84354F1-D269-49B2-A0FF-89FA21A5C69D}|FreshTrack.csproj|C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\wwwroot\\js\\inventory.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{F84354F1-D269-49B2-A0FF-89FA21A5C69D}|FreshTrack.csproj|solutionrelative:wwwroot\\js\\inventory.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F84354F1-D269-49B2-A0FF-89FA21A5C69D}|FreshTrack.csproj|C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\wwwroot\\js\\chatbot.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{F84354F1-D269-49B2-A0FF-89FA21A5C69D}|FreshTrack.csproj|solutionrelative:wwwroot\\js\\chatbot.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F84354F1-D269-49B2-A0FF-89FA21A5C69D}|FreshTrack.csproj|C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\wwwroot\\dashboard.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F84354F1-D269-49B2-A0FF-89FA21A5C69D}|FreshTrack.csproj|solutionrelative:wwwroot\\dashboard.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F84354F1-D269-49B2-A0FF-89FA21A5C69D}|FreshTrack.csproj|C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\inventoryhandler.ashx||{DAB1E6DB-4119-49A3-ACE3-0FE8F3E0669F}",
+      "RelativeMoniker": "D:0:0:{F84354F1-D269-49B2-A0FF-89FA21A5C69D}|FreshTrack.csproj|solutionrelative:inventoryhandler.ashx||{DAB1E6DB-4119-49A3-ACE3-0FE8F3E0669F}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F84354F1-D269-49B2-A0FF-89FA21A5C69D}|FreshTrack.csproj|C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\authhandler.ashx||{DAB1E6DB-4119-49A3-ACE3-0FE8F3E0669F}",
+      "RelativeMoniker": "D:0:0:{F84354F1-D269-49B2-A0FF-89FA21A5C69D}|FreshTrack.csproj|solutionrelative:authhandler.ashx||{DAB1E6DB-4119-49A3-ACE3-0FE8F3E0669F}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F84354F1-D269-49B2-A0FF-89FA21A5C69D}|FreshTrack.csproj|C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\wwwroot\\login.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F84354F1-D269-49B2-A0FF-89FA21A5C69D}|FreshTrack.csproj|solutionrelative:wwwroot\\login.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F84354F1-D269-49B2-A0FF-89FA21A5C69D}|FreshTrack.csproj|C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\wwwroot\\js\\app-js.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{F84354F1-D269-49B2-A0FF-89FA21A5C69D}|FreshTrack.csproj|solutionrelative:wwwroot\\js\\app-js.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F84354F1-D269-49B2-A0FF-89FA21A5C69D}|FreshTrack.csproj|C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\wwwroot\\js\\config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{F84354F1-D269-49B2-A0FF-89FA21A5C69D}|FreshTrack.csproj|solutionrelative:wwwroot\\js\\config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F84354F1-D269-49B2-A0FF-89FA21A5C69D}|FreshTrack.csproj|C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\wwwroot\\js\\shopping.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{F84354F1-D269-49B2-A0FF-89FA21A5C69D}|FreshTrack.csproj|solutionrelative:wwwroot\\js\\shopping.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F84354F1-D269-49B2-A0FF-89FA21A5C69D}|FreshTrack.csproj|C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\wwwroot\\js\\dashboard.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{F84354F1-D269-49B2-A0FF-89FA21A5C69D}|FreshTrack.csproj|solutionrelative:wwwroot\\js\\dashboard.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F84354F1-D269-49B2-A0FF-89FA21A5C69D}|FreshTrack.csproj|C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{F84354F1-D269-49B2-A0FF-89FA21A5C69D}|FreshTrack.csproj|solutionrelative:wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F84354F1-D269-49B2-A0FF-89FA21A5C69D}|FreshTrack.csproj|C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\models\\dtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F84354F1-D269-49B2-A0FF-89FA21A5C69D}|FreshTrack.csproj|solutionrelative:models\\dtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F84354F1-D269-49B2-A0FF-89FA21A5C69D}|FreshTrack.csproj|C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\data\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F84354F1-D269-49B2-A0FF-89FA21A5C69D}|FreshTrack.csproj|solutionrelative:data\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F84354F1-D269-49B2-A0FF-89FA21A5C69D}|FreshTrack.csproj|C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{F84354F1-D269-49B2-A0FF-89FA21A5C69D}|FreshTrack.csproj|solutionrelative:packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F84354F1-D269-49B2-A0FF-89FA21A5C69D}|FreshTrack.csproj|C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\web.debug.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{F84354F1-D269-49B2-A0FF-89FA21A5C69D}|FreshTrack.csproj|solutionrelative:web.debug.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "auth.js",
+              "DocumentMoniker": "C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\wwwroot\\js\\auth.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\auth.js",
+              "ToolTip": "C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\wwwroot\\js\\auth.js",
+              "RelativeToolTip": "wwwroot\\js\\auth.js",
+              "ViewState": "AgIAACsAAAAAAAAAAAAuwHQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-01-13T17:08:15.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthHandler.ashx",
+              "DocumentMoniker": "C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\AuthHandler.ashx",
+              "RelativeDocumentMoniker": "AuthHandler.ashx",
+              "ToolTip": "C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\AuthHandler.ashx",
+              "RelativeToolTip": "AuthHandler.ashx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000192|",
+              "WhenOpened": "2026-01-13T17:35:12.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ChatbotHandler.ashx",
+              "DocumentMoniker": "C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\ChatbotHandler.ashx",
+              "RelativeDocumentMoniker": "ChatbotHandler.ashx",
+              "ToolTip": "C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\ChatbotHandler.ashx",
+              "RelativeToolTip": "ChatbotHandler.ashx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000192|",
+              "WhenOpened": "2026-01-18T17:46:17.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InventoryHandler.ashx",
+              "DocumentMoniker": "C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\InventoryHandler.ashx",
+              "RelativeDocumentMoniker": "InventoryHandler.ashx",
+              "ToolTip": "C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\InventoryHandler.ashx",
+              "RelativeToolTip": "InventoryHandler.ashx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000192|",
+              "WhenOpened": "2026-01-13T17:35:10.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Dashboard.html",
+              "DocumentMoniker": "C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\wwwroot\\Dashboard.html",
+              "RelativeDocumentMoniker": "wwwroot\\Dashboard.html",
+              "ToolTip": "C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\wwwroot\\Dashboard.html",
+              "RelativeToolTip": "wwwroot\\Dashboard.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-01-13T16:46:36.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "dashboard.js",
+              "DocumentMoniker": "C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\wwwroot\\js\\dashboard.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\dashboard.js",
+              "ToolTip": "C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\wwwroot\\js\\dashboard.js",
+              "RelativeToolTip": "wwwroot\\js\\dashboard.js",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAIwC0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-01-13T17:28:59.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "config.js",
+              "DocumentMoniker": "C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\wwwroot\\js\\config.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\config.js",
+              "ToolTip": "C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\wwwroot\\js\\config.js",
+              "RelativeToolTip": "wwwroot\\js\\config.js",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAowCwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-01-13T17:08:36.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "chatbot.js",
+              "DocumentMoniker": "C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\wwwroot\\js\\chatbot.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\chatbot.js",
+              "ToolTip": "C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\wwwroot\\js\\chatbot.js",
+              "RelativeToolTip": "wwwroot\\js\\chatbot.js",
+              "ViewState": "AgIAANcAAAAAAAAAAAAuwPYAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-01-18T17:56:49.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "inventory.js",
+              "DocumentMoniker": "C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\wwwroot\\js\\inventory.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\inventory.js",
+              "ToolTip": "C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\wwwroot\\js\\inventory.js",
+              "RelativeToolTip": "wwwroot\\js\\inventory.js",
+              "ViewState": "AgIAAC8BAAAAAAAAAAAuwE4BAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-01-18T12:11:11.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\Web.config",
+              "RelativeDocumentMoniker": "Web.config",
+              "ToolTip": "C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\Web.config",
+              "RelativeToolTip": "Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-01-13T17:09:30.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Login.html",
+              "DocumentMoniker": "C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\wwwroot\\Login.html",
+              "RelativeDocumentMoniker": "wwwroot\\Login.html",
+              "ToolTip": "C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\wwwroot\\Login.html",
+              "RelativeToolTip": "wwwroot\\Login.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFQAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-01-13T17:07:22.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "app-js.js",
+              "DocumentMoniker": "C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\wwwroot\\js\\app-js.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\app-js.js",
+              "ToolTip": "C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\wwwroot\\js\\app-js.js",
+              "RelativeToolTip": "wwwroot\\js\\app-js.js",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAQwFEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-01-13T17:08:34.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "shopping.js",
+              "DocumentMoniker": "C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\wwwroot\\js\\shopping.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\shopping.js",
+              "ToolTip": "C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\wwwroot\\js\\shopping.js",
+              "RelativeToolTip": "wwwroot\\js\\shopping.js",
+              "ViewState": "AgIAAL4AAAAAAAAAAAAcwJAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-01-21T18:58:52.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "style.css",
+              "DocumentMoniker": "C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\wwwroot\\css\\style.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\style.css",
+              "ToolTip": "C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\wwwroot\\css\\style.css",
+              "RelativeToolTip": "wwwroot\\css\\style.css",
+              "ViewState": "AgIAAM8DAAAAAAAAAAAAADYDAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-18T16:07:03.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\packages.config",
+              "RelativeDocumentMoniker": "packages.config",
+              "ToolTip": "C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\packages.config",
+              "RelativeToolTip": "packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-01-18T19:05:47.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Web.Debug.config",
+              "DocumentMoniker": "C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\Web.Debug.config",
+              "RelativeDocumentMoniker": "Web.Debug.config",
+              "ToolTip": "C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\Web.Debug.config",
+              "RelativeToolTip": "Web.Debug.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-01-13T18:20:33.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\Data\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "Data\\DatabaseHelper.cs",
+              "ToolTip": "C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\Data\\DatabaseHelper.cs",
+              "RelativeToolTip": "Data\\DatabaseHelper.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAcwFQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T17:33:15.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DTOs.cs",
+              "DocumentMoniker": "C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\Models\\DTOs.cs",
+              "RelativeDocumentMoniker": "Models\\DTOs.cs",
+              "ToolTip": "C:\\Users\\Toshiba\\Downloads\\Web Lab\\FreshTrack\\FreshTrack\\Models\\DTOs.cs",
+              "RelativeToolTip": "Models\\DTOs.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAuwGwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T17:33:09.189Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - FreshTrack</title>
+    <link rel="stylesheet" href="css/style.css">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <span class="brand-icon">🍎</span>
+                <span class="brand-name">FreshTrack</span>
+            </div>
+            <div class="nav-menu">
+                <a href="Dashboard.html" class="nav-link active">
+                    <span>🏠</span> Dashboard
+                </a>
+                <a href="Inventory.html" class="nav-link">
+                    <span>📦</span> Inventory
+                </a>
+                <a href="ShoppingList.html" class="nav-link">
+                    <span>🛒</span> Shopping List
+                </a>
+            </div>
+            <div class="nav-user">
+                <div class="user-avatar" id="user-avatar">JD</div>
+                <span class="user-name" id="user-name">John Doe</span>
+                <button class="logout-btn" id="logout-btn">Logout</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="page-header">
+            <div>
+                <h1 class="page-title" id="greeting">Good morning, John! 👋</h1>
+                <p class="page-subtitle">Here's what's happening with your groceries today.</p>
+            </div>
+            <button class="btn btn-add" id="add-item-btn">+ Add Item</button>
+        </div>
+
+        <div class="stats-dashboard">
+            <div class="stat-card-dash">
+                <div class="stat-header">
+                    <span class="stat-title">Total Items</span>
+                    <span class="stat-icon">📦</span>
+                </div>
+                <div class="stat-number" id="total-items">12</div>
+                <div class="stat-change">↑ 12% from last week</div>
+            </div>
+
+            <div class="stat-card-dash warning">
+                <div class="stat-header">
+                    <span class="stat-title">Expiring Soon</span>
+                    <span class="stat-icon">⚠️</span>
+                </div>
+                <div class="stat-number" id="expiring-items">3</div>
+            </div>
+
+            <div class="stat-card-dash danger">
+                <div class="stat-header">
+                    <span class="stat-title">Expired</span>
+                    <span class="stat-icon">🚨</span>
+                </div>
+                <div class="stat-number" id="expired-items">1</div>
+            </div>
+
+            <div class="stat-card-dash success">
+                <div class="stat-header">
+                    <span class="stat-title">Money Saved</span>
+                    <span class="stat-icon">📈</span>
+                </div>
+                <div class="stat-number" id="money-saved">$45</div>
+                <div class="stat-change">↑ 8% from last week</div>
+            </div>
+        </div>
+
+        <div class="content-section">
+            <div class="section-header">
+                <div>
+                    <h2 class="section-title">Expiring Soon</h2>
+                    <p class="section-subtitle">Items that need your attention</p>
+                </div>
+                <a href="Inventory.html" class="view-all-link">View All →</a>
+            </div>
+            <div id="expiring-list"></div>
+        </div>
+
+        <div class="content-section">
+            <div class="section-header">
+                <div>
+                    <h2 class="section-title">Shopping List</h2>
+                    <p class="section-subtitle">Items to buy this week</p>
+                </div>
+                <a href="ShoppingList.html" class="view-all-link">View Shopping List →</a>
+            </div>
+            <div class="shopping-section" style="padding: 0;">
+                <div style="display: flex; align-items: center; justify-content: center; padding: 3rem; background: #fef3c7; border-radius: 12px;">
+                    <div style="text-align: center;">
+                        <div style="font-size: 3rem; margin-bottom: 1rem;">🛒</div>
+                        <div style="font-size: 2rem; font-weight: 700; margin-bottom: 0.5rem;" id="shopping-count">7 items</div>
+                        <div style="color: #64748b; margin-bottom: 1.5rem;">to buy this week</div>
+                        <a href="ShoppingList.html" class="btn" style="background: #f59e0b; color: white; text-decoration: none;">View Shopping List</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+  
+    <button id="chat-toggle-btn" style="
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 60px;
+    height: 60px;
+    background: orange;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    font-size: 28px;
+    z-index: 9999;
+">
+        🤖
+    </button>
+  
+
+    
+    <div class="chatbot-container" id="chatbot-container">
+        <div class="chat-header">
+            <div class="chat-header-title">
+                <span>🤖</span>
+                <span>Recipe Assistant</span>
+            </div>
+            <button class="chat-close-btn" id="chat-close-btn">×</button>
+        </div>
+
+        <div class="chat-quick-actions">
+            <button class="chat-quick-action" data-action="suggest">Suggest Recipe</button>
+            <button class="chat-quick-action" data-action="quick">Quick Meal</button>
+            <button class="chat-quick-action" data-action="healthy">Healthy Option</button>
+        </div>
+
+        <div class="chat-messages" id="chat-messages">
+           
+        </div>
+
+        <div class="chat-input-container">
+            <form class="chat-input-form" id="chat-form">
+                <input type="text"
+                       class="chat-input"
+                       id="chat-input"
+                       placeholder="Ask me for recipe ideas..."
+                       autocomplete="off" />
+                <button type="submit" class="chat-send-btn" id="chat-send-btn">
+                    ➤
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/dashboard.js"></script>
+    <script src="js/chatbot.js"></script>
+    <script>
+        let idleTime = 0;
+        const idleLimit = 10; 
+        const checkInterval = 60000; 
+
+        
+        document.addEventListener("mousemove", () => idleTime = 0);
+        document.addEventListener("keydown", () => idleTime = 0);
+        document.addEventListener("click", () => idleTime = 0);
+        document.addEventListener("scroll", () => idleTime = 0);
+
+        
+        setInterval(async () => {
+            idleTime++;
+
+            if (idleTime >= idleLimit) {
+                try {
+                    await fetch("AuthHandler.ashx?action=logout", { method: "POST", credentials: "include" });
+                    alert("Session expired due to inactivity.");
+                    window.location.replace("Login.html");
+                } catch (err) {
+                    console.error("Error during idle logout:", err);
+                    window.location.replace("Login.html");
+                }
+            }
+        }, checkInterval);
+    </script>
+</body>
+</html>
